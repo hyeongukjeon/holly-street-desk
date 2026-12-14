@@ -5,7 +5,7 @@ A Forge app and Rovo agent for teams that look after streets, parks, campuses an
 Built for Atlassian Codegeist 2026. It runs entirely on Atlassian's platform: no external requests, no outside AI models.
 
 - **Demo video:** _(YouTube link added at submission)_
-- **Install link:** _(see "Try it" below)_
+- **Install link (Jira + Confluence):** in [docs/devpost-submission.md](docs/devpost-submission.md#links)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 - **Support:** [open an issue](https://github.com/hyeongukjeon/holly-street-desk/issues)
 
