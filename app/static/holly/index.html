@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Holly</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div id="app">
+      <header class="bar glass">
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+            <defs><linearGradient id="mk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fe3ff" /><stop offset="1" stop-color="#ff4d8d" /></linearGradient></defs>
+            <rect x="3" y="3" width="11" height="11" rx="3" fill="none" stroke="url(#mk)" stroke-width="2" />
+            <rect x="18" y="3" width="11" height="11" rx="3" fill="rgba(63,227,255,0.25)" stroke="#3fe3ff" stroke-width="1.4" />
+            <rect x="3" y="18" width="11" height="11" rx="3" fill="rgba(70,245,180,0.2)" stroke="#46f5b4" stroke-width="1.4" />
+            <circle cx="23.5" cy="23.5" r="4.5" fill="#ff4d8d" />
+          </svg>
+          <div>
+            <h1>Holly</h1>
+            <p id="place">Seongsu-dong, Seoul</p>
+          </div>
+        </div>
+        <div class="spacer"></div>
+        <div class="seg" role="tablist" aria-label="View">
+          <span class="thumb"></span>
+          <button role="tab" data-view="today" class="on">Today</button>
+          <button role="tab" data-view="patterns">Pattern radar</button>
+        </div>
+        <span class="status" id="status">Loading</span>
+        <button class="ghost" id="run">Run weekly check</button>
+      </header>
+
+      <section id="v-today" class="today">
+        <div class="stage glass">
+          <svg id="map" role="img" aria-label="Street blocks of the district, colored by data"></svg>
+          <div class="stage-head">
+            <div class="headline">
+              <h2 id="hl">Reading the street</h2>
+              <p id="hl-sub"></p>
+            </div>
+            <div class="modes glass" role="group" aria-label="Color blocks by">
+              <button data-mode="open" class="on">Open reports</button>
+              <button data-mode="trend">30-day change</button>
+              <button data-mode="risk">Pattern risk</button>
+            </div>
+          </div>
+          <div class="legend glass" id="legend"></div>
+          <div class="card-block glass hidden" id="block-card"></div>
+        </div>
+        <aside class="side glass">
+          <h2>Fix first this week</h2>
+          <p class="lede" id="lede"></p>
+          <ol class="fix" id="fix"></ol>
+          <button class="cta" id="approve">Approve and send routes</button>
+          <div class="routes" id="routes"></div>
+        </aside>
+      </section>
+
+      <section id="v-patterns" class="hidden">
+        <div class="patterns" id="pcards"></div>
+        <p class="caveat">Every result is computed by code from this district's own reports. Observational data, not proof of cause.</p>
+      </section>
+      <p class="foot" id="attr"></p>
+    </div>
+    <div class="toast glass hidden" id="toast" role="status"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

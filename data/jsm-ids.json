@@ -1,0 +1,131 @@
+{
+ "projectId": "10202",
+ "projectKey": "STREET",
+ "serviceDeskId": "14",
+ "issueTypes": [
+  {
+   "self": "https://one-atlas-gzmr.atlassian.net/rest/api/3/issuetype/10017",
+   "id": "10017",
+   "description": "Log a maintenance concern that needs our attention.",
+   "iconUrl": "https://one-atlas-gzmr.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10562?size=medium",
+   "name": "Report a maintenance issue",
+   "subtask": false,
+   "avatarId": 10562,
+   "hierarchyLevel": 0
+  },
+  {
+   "self": "https://one-atlas-gzmr.atlassian.net/rest/api/3/issuetype/10018",
+   "id": "10018",
+   "description": "Need help with your upcoming office or desk move? Log your request here.",
+   "iconUrl": "https://one-atlas-gzmr.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10563?size=medium",
+   "name": "Request a move",
+   "subtask": false,
+   "avatarId": 10563,
+   "hierarchyLevel": 0
+  },
+  {
+   "self": "https://one-atlas-gzmr.atlassian.net/rest/api/3/issuetype/10019",
+   "id": "10019",
+   "description": "Send a request to help you plan your upcoming event.",
+   "iconUrl": "https://one-atlas-gzmr.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10564?size=medium",
+   "name": "Request an event",
+   "subtask": false,
+   "avatarId": 10564,
+   "hierarchyLevel": 0
+  },
+  {
+   "self": "https://one-atlas-gzmr.atlassian.net/rest/api/3/issuetype/10020",
+   "id": "10020",
+   "description": "Send us a question or make a general request.",
+   "iconUrl": "https://one-atlas-gzmr.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10565?size=medium",
+   "name": "Questions for facilities",
+   "subtask": false,
+   "avatarId": 10565,
+   "hierarchyLevel": 0
+  },
+  {
+   "self": "https://one-atlas-gzmr.atlassian.net/rest/api/3/issuetype/10016",
+   "id": "10016",
+   "description": "Request received from your email support channel.",
+   "iconUrl": "https://one-atlas-gzmr.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10561?size=medium",
+   "name": "Emailed request",
+   "subtask": false,
+   "avatarId": 10561,
+   "hierarchyLevel": 0
+  },
+  {
+   "self": "https://one-atlas-gzmr.atlassian.net/rest/api/3/issuetype/10002",
+   "id": "10002",
+   "description": "소규모 개별 업무입니다.",
+   "iconUrl": "https://one-atlas-gzmr.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10318?size=medium",
+   "name": "작업",
+   "subtask": false,
+   "avatarId": 10318,
+   "hierarchyLevel": 0
+  },
+  {
+   "self": "https://one-atlas-gzmr.atlassian.net/rest/api/3/issuetype/10003",
+   "id": "10003",
+   "description": "대량 작업 일부인 소규모 업무.",
+   "iconUrl": "https://one-atlas-gzmr.atlassian.net/rest/api/2/universal_avatar/view/type/issuetype/avatar/10316?size=medium",
+   "name": "하위 작업",
+   "subtask": true,
+   "avatarId": 10316,
+   "hierarchyLevel": -1
+  },
+  {
+   "self": "https://one-atlas-gzmr.atlassian.net/rest/api/3/issuetype/10205",
+   "id": "10205",
+   "description": "A confidential case for managing investigations, complaints and HR matters.",
+   "iconUrl": "https://one-atlas-gzmr.atlassian.net/servicedesk/issue-type-icons?icon=service-request",
+   "name": "Case",
+   "subtask": false,
+   "hierarchyLevel": 0
+  }
+ ],
+ "requestTypes": [
+  {
+   "id": "325",
+   "name": "Questions for facilities",
+   "issueTypeId": "10020"
+  },
+  {
+   "id": "322",
+   "name": "Report a maintenance issue",
+   "issueTypeId": "10017"
+  },
+  {
+   "id": "323",
+   "name": "Request a move",
+   "issueTypeId": "10018"
+  },
+  {
+   "id": "324",
+   "name": "Request an event",
+   "issueTypeId": "10019"
+  },
+  {
+   "id": "326",
+   "name": "Emailed request",
+   "issueTypeId": "10016"
+  },
+  {
+   "id": "321",
+   "name": "Manage maintenance issue",
+   "issueTypeId": "10205"
+  },
+  {
+   "id": "320",
+   "name": "Report a workplace safety incident",
+   "issueTypeId": "10205"
+  }
+ ],
+ "categoryRequestTypes": {
+  "Damage": "327",
+  "Graffiti": "328",
+  "Litter": "329",
+  "Lighting": "330",
+  "Seating & Shade": "331",
+  "Other": "332"
+ }
+}

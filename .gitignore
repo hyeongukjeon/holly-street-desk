@@ -1,0 +1,14 @@
+.env
+.env.*
+node_modules/
+data/local-kvs.json
+data/bundle-check/
+app/static/holly/build/
+app/static/holly/dev/mock-data.json
+data/last-test.txt
+video/film/hf/
+video/film/mcp_run_raw.jsonl
+video/mcp-demo/
+video/final/
+video/film/review/
+.claude/

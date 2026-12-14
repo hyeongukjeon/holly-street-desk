@@ -1,0 +1,66 @@
+{
+ "voice": "af_heart",
+ "speed": 1.0,
+ "scenes": [
+  {
+   "id": "s01_scan",
+   "text": "Every street keeps a record of what breaks. A cracked bench. A streetlight that's out. Graffiti on a shutter."
+  },
+  {
+   "id": "s02_order",
+   "text": "Most teams fix these in the order they come in. But it turns out, the order really matters."
+  },
+  {
+   "id": "s03_groningen",
+   "text": "In Groningen, researchers found that people littered twice as often in an alley covered in graffiti. Leave a little disorder alone, and it invites more."
+  },
+  {
+   "id": "s04_title",
+   "text": "So we built Holly Street Desk. It's a Jira app and a Rovo agent that reads street reports the way urban researchers read streets."
+  },
+  {
+   "id": "s05_intake",
+   "text": "Here's a report coming in through Jira Service Management. Holly reads the sticker on the bench, finds it in Jira Assets, and sends it straight to the right crew."
+  },
+  {
+   "id": "s06_dupe",
+   "text": "Someone else reports the same bench? Holly links the two, and lets them know it's already being handled."
+  },
+  {
+   "id": "s07_patterns",
+   "text": "Every week, Holly checks five research patterns against the team's own reports. Here, graffiti left up for more than five days was followed by eight times more litter on the same block. And cleanups cut reports by more than half."
+  },
+  {
+   "id": "s08_honest",
+   "text": "When there isn't enough data, like shade in the plazas, Holly just says so. No guessing. Every result shows its sample size, and where it came from."
+  },
+  {
+   "id": "s08b_confluence",
+   "text": "It writes all of this up in Confluence, too. The hypothesis, the source, how it was checked, and the limits. So anyone on the team can follow the reasoning."
+  },
+  {
+   "id": "s09_beams",
+   "text": "That evidence turns into this week's fix order. Old graffiti where disorder spreads goes first. Then the lights, on streets where people already feel unsafe."
+  },
+  {
+   "id": "s10_approve",
+   "text": "The team lead can skip anything that doesn't make sense this week. Just switch it off, and approve. Holly sends each crew a single walking route."
+  },
+  {
+   "id": "s11_rovo",
+   "text": "And anyone can just ask Holly in Rovo. The numbers come from code, so the agent explains them. It doesn't make them up."
+  },
+  {
+   "id": "s12_after",
+   "text": "After a fix, Holly checks whether reports actually went down. And it's upfront that this is observational data, not proof."
+  },
+  {
+   "id": "s13_mcp",
+   "text": "The same tools work outside Atlassian, too. Here's Claude, connected through MCP, asking Holly what to fix first. Same ranked list. Same evidence. Same caveat."
+  },
+  {
+   "id": "s14_close",
+   "text": "It all runs on Atlassian, and no data leaves your site. Holly Street Desk. Fix the street in the order that matters."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:03,477
+The team lead can skip anything that doesn't make sense this week.
+
+2
+00:00:03,777 --> 00:00:05,463
+Just switch it off, and approve.
+
+3
+00:00:05,763 --> 00:00:08,344
+Holly sends each crew a single walking route.

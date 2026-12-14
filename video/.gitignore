@@ -1,0 +1,11 @@
+node_modules/
+.auth-profile/
+out/
+*.mp4
+*.wav
+.venv/
+models/
+.chrome-profile/
+blender-data/*.blend*
+blender-data/preview/
+render/

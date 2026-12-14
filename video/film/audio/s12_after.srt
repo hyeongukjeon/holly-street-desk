@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:03,669
+After a fix, Holly checks whether reports actually went down.
+
+2
+00:00:03,969 --> 00:00:07,425
+And it's upfront that this is observational data, not proof.

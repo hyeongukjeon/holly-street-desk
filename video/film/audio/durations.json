@@ -1,0 +1,287 @@
+{
+ "s01_scan": {
+  "duration": 7.11,
+  "cues": [
+   [
+    0.0,
+    2.2,
+    "Every street keeps a record of what breaks."
+   ],
+   [
+    2.5,
+    3.56,
+    "A cracked bench."
+   ],
+   [
+    3.86,
+    5.23,
+    "A streetlight that's out."
+   ],
+   [
+    5.53,
+    6.81,
+    "Graffiti on a shutter."
+   ]
+  ]
+ },
+ "s02_order": {
+  "duration": 5.31,
+  "cues": [
+   [
+    0.0,
+    2.37,
+    "Most teams fix these in the order they come in."
+   ],
+   [
+    2.67,
+    5.01,
+    "But it turns out, the order really matters."
+   ]
+  ]
+ },
+ "s03_groningen": {
+  "duration": 8.88,
+  "cues": [
+   [
+    0.0,
+    5.63,
+    "In Groningen, researchers found that people littered twice as often in an alley covered in graffiti."
+   ],
+   [
+    5.93,
+    8.58,
+    "Leave a little disorder alone, and it invites more."
+   ]
+  ]
+ },
+ "s04_title": {
+  "duration": 8.56,
+  "cues": [
+   [
+    0.0,
+    1.73,
+    "So we built Holly Street Desk."
+   ],
+   [
+    2.03,
+    8.26,
+    "It's a Jira app and a Rovo agent that reads street reports the way urban researchers read streets."
+   ]
+  ]
+ },
+ "s05_intake": {
+  "duration": 9.47,
+  "cues": [
+   [
+    0.0,
+    3.2,
+    "Here's a report coming in through Jira Service Management."
+   ],
+   [
+    3.5,
+    9.17,
+    "Holly reads the sticker on the bench, finds it in Jira Assets, and sends it straight to the right crew."
+   ]
+  ]
+ },
+ "s06_dupe": {
+  "duration": 6.04,
+  "cues": [
+   [
+    0.0,
+    1.94,
+    "Someone else reports the same bench?"
+   ],
+   [
+    2.24,
+    5.74,
+    "Holly links the two, and lets them know it's already being handled."
+   ]
+  ]
+ },
+ "s07_patterns": {
+  "duration": 13.61,
+  "cues": [
+   [
+    0.0,
+    4.46,
+    "Every week, Holly checks five research patterns against the team's own reports."
+   ],
+   [
+    4.76,
+    10.77,
+    "Here, graffiti left up for more than five days was followed by eight times more litter on the same block."
+   ],
+   [
+    11.07,
+    13.31,
+    "And cleanups cut reports by more than half."
+   ]
+  ]
+ },
+ "s08_honest": {
+  "duration": 9.16,
+  "cues": [
+   [
+    0.0,
+    4.01,
+    "When there isn't enough data, like shade in the plazas, Holly just says so."
+   ],
+   [
+    4.31,
+    5.27,
+    "No guessing."
+   ],
+   [
+    5.57,
+    8.86,
+    "Every result shows its sample size, and where it came from."
+   ]
+  ]
+ },
+ "s08b_confluence": {
+  "duration": 9.31,
+  "cues": [
+   [
+    0.0,
+    2.35,
+    "It writes all of this up in Confluence, too."
+   ],
+   [
+    2.65,
+    5.95,
+    "The hypothesis, the source, how it was checked, and the limits."
+   ],
+   [
+    6.25,
+    9.01,
+    "So anyone on the team can follow the reasoning."
+   ]
+  ]
+ },
+ "s09_beams": {
+  "duration": 9.18,
+  "cues": [
+   [
+    0.0,
+    2.37,
+    "That evidence turns into this week's fix order."
+   ],
+   [
+    2.67,
+    5.33,
+    "Old graffiti where disorder spreads goes first."
+   ],
+   [
+    5.63,
+    8.88,
+    "Then the lights, on streets where people already feel unsafe."
+   ]
+  ]
+ },
+ "s10_approve": {
+  "duration": 8.64,
+  "cues": [
+   [
+    0.0,
+    3.48,
+    "The team lead can skip anything that doesn't make sense this week."
+   ],
+   [
+    3.78,
+    5.46,
+    "Just switch it off, and approve."
+   ],
+   [
+    5.76,
+    8.34,
+    "Holly sends each crew a single walking route."
+   ]
+  ]
+ },
+ "s11_rovo": {
+  "duration": 7.66,
+  "cues": [
+   [
+    0.0,
+    2.39,
+    "And anyone can just ask Holly in Rovo."
+   ],
+   [
+    2.69,
+    5.85,
+    "The numbers come from code, so the agent explains them."
+   ],
+   [
+    6.15,
+    7.36,
+    "It doesn't make them up."
+   ]
+  ]
+ },
+ "s12_after": {
+  "duration": 7.73,
+  "cues": [
+   [
+    0.0,
+    3.67,
+    "After a fix, Holly checks whether reports actually went down."
+   ],
+   [
+    3.97,
+    7.43,
+    "And it's upfront that this is observational data, not proof."
+   ]
+  ]
+ },
+ "s13_mcp": {
+  "duration": 11.93,
+  "cues": [
+   [
+    0.0,
+    2.52,
+    "The same tools work outside Atlassian, too."
+   ],
+   [
+    2.82,
+    7.36,
+    "Here's Claude, connected through MCP, asking Holly what to fix first."
+   ],
+   [
+    7.66,
+    8.83,
+    "Same ranked list."
+   ],
+   [
+    9.13,
+    10.22,
+    "Same evidence."
+   ],
+   [
+    10.52,
+    11.63,
+    "Same caveat."
+   ]
+  ]
+ },
+ "s14_close": {
+  "duration": 7.53,
+  "cues": [
+   [
+    0.0,
+    3.31,
+    "It all runs on Atlassian, and no data leaves your site."
+   ],
+   [
+    3.61,
+    4.82,
+    "Holly Street Desk."
+   ],
+   [
+    5.12,
+    7.23,
+    "Fix the street in the order that matters."
+   ]
+  ]
+ }
+}

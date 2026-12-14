@@ -1,0 +1,252 @@
+modules:
+  trigger:
+    - key: report-created
+      function: on-issue-created
+      events:
+        - avi:jira:created:issue
+      filter:
+        ignoreSelf: true
+    - key: report-commented
+      function: on-comment-created
+      events:
+        - avi:jira:commented:issue
+      filter:
+        ignoreSelf: true
+  scheduledTrigger:
+    - key: weekly-patterns
+      function: weekly-run
+      interval: week
+  consumer:
+    - key: setup-consumer
+      queue: holly-setup
+      function: setup-worker
+  jira:issuePanel:
+    - key: holly-issue-panel
+      resource: panel
+      resolver:
+        function: resolver
+      render: native
+      title: Holly Street Desk
+      icon: resource:icons;holly.svg
+  jira:projectPage:
+    - key: holly-desk
+      resource: holly
+      resolver:
+        function: resolver
+      title: Holly
+      icon: resource:icons;holly.svg
+  jira:globalPage:
+    - key: holly-map
+      resource: holly
+      resolver:
+        function: resolver
+      title: Holly
+      icon: resource:icons;holly.svg
+  jira:adminPage:
+    - key: holly-admin
+      resource: admin
+      resolver:
+        function: resolver
+      render: native
+      title: Holly Street Desk
+  rovo:agent:
+    - key: holly
+      name: Holly
+      description: Street operations agent. Ranks what crews should fix first using research patterns tested on your own street reports.
+      icon: resource:icons;holly.svg
+      prompt: resource:prompts;holly.txt
+      conversationStarters:
+        - What should crews fix first today?
+        - Why is block C-3 near the top?
+        - Did the cleanup on block C-5 reduce reports?
+        - Which benches keep breaking?
+      actions:
+        - get-fix-order
+        - get-block-summary
+        - get-open-reports
+        - get-pattern-results
+        - get-before-after
+        - publish-fix-order
+        - approve-fix-order
+        - merge-duplicates
+  action:
+    - key: get-fix-order
+      name: Get fix order
+      function: a-fix-order
+      actionVerb: GET
+      description: Ranked list of open street reports for this week with the reasons for each score, and one walking route per crew.
+      inputs:
+        limit:
+          title: How many items
+          type: integer
+          required: false
+          description: Number of top items to return (default 10, max 25).
+    - key: get-block-summary
+      name: Get block summary
+      function: a-block
+      actionVerb: GET
+      description: Numbers for one street block (A-1 to E-6) - open reports, reports in the last 30 vs previous 30 days, assets, and which research patterns involve it.
+      inputs:
+        block:
+          title: Block code
+          type: string
+          required: true
+          description: Block code such as C-3.
+    - key: get-open-reports
+      name: Get open reports
+      function: a-open
+      actionVerb: GET
+      description: Open street reports, optionally for one block or category (Damage, Graffiti, Litter, Lighting, Seating & Shade, Other), oldest first.
+      inputs:
+        block:
+          title: Block code
+          type: string
+          required: false
+          description: Optional block code such as C-3.
+        category:
+          title: Category
+          type: string
+          required: false
+          description: Optional report category.
+    - key: get-pattern-results
+      name: Get pattern results
+      function: a-patterns
+      actionVerb: GET
+      description: Results of the urban research patterns tested on this team's own reports (disorder spreads, care is noticed, repeat failures, dark streets feel unsafe, shade and seating), with sources, sample sizes and verdicts.
+      inputs:
+        pattern:
+          title: Pattern
+          type: string
+          required: false
+          description: Optional pattern id or name, for example disorder-contagion.
+    - key: get-before-after
+      name: Get before and after
+      function: a-before-after
+      actionVerb: GET
+      description: Compares reports in the 14 days before and after the most recent fix on a block or asset.
+      inputs:
+        block:
+          title: Block code
+          type: string
+          required: false
+          description: Block code such as C-5.
+        asset:
+          title: Asset ID
+          type: string
+          required: false
+          description: Asset ID such as BEN-C2-01.
+    - key: publish-fix-order
+      name: Publish fix order page
+      function: a-publish
+      actionVerb: CREATE
+      description: Writes or updates this week's Fix Order page in Confluence and returns its link.
+    - key: approve-fix-order
+      name: Approve fix order
+      function: a-approve
+      actionVerb: CREATE
+      description: Approves this week's fix order and creates one route work item per crew. Only call this after the user explicitly says to approve. Optionally exclude reports or blocks.
+      inputs:
+        exclude:
+          title: Exclude
+          type: string
+          required: false
+          description: Comma separated report keys (STREET-12) or block codes (C-4) to leave out.
+    - key: merge-duplicates
+      name: Merge duplicate reports
+      function: a-merge
+      actionVerb: UPDATE
+      description: Marks one report as a duplicate of another and links them. Only call after the user confirms.
+      inputs:
+        issueKey:
+          title: Duplicate report
+          type: string
+          required: true
+          description: Key of the duplicate report.
+        duplicateOfKey:
+          title: Original report
+          type: string
+          required: true
+          description: Key of the report to keep.
+  rovo:mcp:
+    - key: holly-mcp
+      name: Holly Street Desk
+      tools:
+        - get-fix-order
+        - get-block-summary
+        - get-open-reports
+        - get-pattern-results
+        - get-before-after
+  function:
+    - key: on-issue-created
+      handler: index.onIssueCreated
+    - key: on-comment-created
+      handler: index.onCommentCreated
+    - key: resolver
+      handler: index.handler
+    - key: setup-worker
+      handler: index.setupWorker
+      timeoutSeconds: 900
+    - key: weekly-run
+      handler: index.weeklyTrigger
+      timeoutSeconds: 600
+    - key: a-fix-order
+      handler: index.getFixOrder
+    - key: a-block
+      handler: index.getBlockSummary
+    - key: a-open
+      handler: index.getOpenReports
+    - key: a-patterns
+      handler: index.getPatternResults
+    - key: a-before-after
+      handler: index.getBeforeAfter
+    - key: a-publish
+      handler: index.publishFixOrder
+    - key: a-approve
+      handler: index.approveFixOrder
+    - key: a-merge
+      handler: index.mergeDuplicates
+resources:
+  - key: panel
+    path: src/frontend/panel.jsx
+  - key: admin
+    path: src/frontend/admin.jsx
+  - key: holly
+    path: static/holly/build
+  - key: icons
+    path: static/icons
+  - key: prompts
+    path: prompts
+app:
+  rovo:
+    tag: holly
+    description: Street operations agent that ranks repairs using research patterns tested on your reports
+    keywords:
+      - public-space
+      - field-operations
+  id: ari:cloud:ecosystem::app/c43220aa-51b4-4cd6-881e-170bdd98fccc
+  runtime:
+    name: nodejs24.x
+    memoryMB: 512
+    architecture: arm64
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:jira-user
+    - read:servicedesk-request
+    - write:servicedesk-request
+    - storage:app
+    - read:cmdb-object:jira
+    - write:cmdb-object:jira
+    - read:cmdb-schema:jira
+    - write:cmdb-schema:jira
+    - read:cmdb-type:jira
+    - write:cmdb-type:jira
+    - read:cmdb-attribute:jira
+    - write:cmdb-attribute:jira
+    - read:cmdb-icon:jira
+    - read:cmdb-config:jira
+    - read:space:confluence
+    - write:space:confluence
+    - read:page:confluence
+    - write:page:confluence

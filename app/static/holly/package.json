@@ -1,0 +1,16 @@
+{
+  "name": "holly-street-map",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@forge/bridge": "^7.5.0",
+    "motion": "^15.0.2"
+  }
+}

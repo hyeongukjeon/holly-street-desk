@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const dir = new URL('./.auth-profile', import.meta.url).pathname.replace(/^\/([A-Z]:)/, '$1');
+const ctx = await chromium.launchPersistentContext(dir, { headless: true, viewport: { width: 1600, height: 900 } });
+const page = ctx.pages()[0] || (await ctx.newPage());
+await page.goto('https://one-atlas-gzmr.atlassian.net/jira/servicedesk/projects/STREET', { waitUntil: 'domcontentloaded' });
+await page.waitForTimeout(15000);
+const login = await page.locator('input[type=email], #username').count();
+console.log(page.url().slice(0, 90), 'loginFields=' + login);
+await page.screenshot({ path: 'out-auth.png' });
+await ctx.close();

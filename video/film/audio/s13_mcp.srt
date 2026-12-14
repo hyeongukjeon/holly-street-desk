@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,517
+The same tools work outside Atlassian, too.
+
+2
+00:00:02,817 --> 00:00:07,361
+Here's Claude, connected through MCP, asking Holly what to fix first.
+
+3
+00:00:07,661 --> 00:00:08,835
+Same ranked list.
+
+4
+00:00:09,135 --> 00:00:10,223
+Same evidence.
+
+5
+00:00:10,523 --> 00:00:11,632
+Same caveat.

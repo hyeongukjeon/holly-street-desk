@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:02,197
+Every street keeps a record of what breaks.
+
+2
+00:00:02,497 --> 00:00:03,564
+A cracked bench.
+
+3
+00:00:03,864 --> 00:00:05,229
+A streetlight that's out.
+
+4
+00:00:05,529 --> 00:00:06,809
+Graffiti on a shutter.

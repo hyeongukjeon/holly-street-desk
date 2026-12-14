@@ -1,0 +1,10 @@
+{
+  "name": "holly-street-desk-tools",
+  "private": true,
+  "type": "module",
+  "description": "Setup and sample-data scripts for the Holly Street Desk Forge app (not deployed).",
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@turf/turf": "^7.5.1"
+  }
+}

@@ -1,0 +1,65 @@
+{
+ "title": "claude &middot; ~/street-ops &middot; mcp: holly (mcp.atlassian.com/forge)",
+ "tag": "CLAUDE CODE // CONNECTED THROUGH MCP",
+ "lines": [
+  {
+   "kind": "user",
+   "text": "What should our street crews fix first this week? Use the Holly tools."
+  },
+  {
+   "kind": "tool",
+   "text": "",
+   "html": "&#9679; holly &middot; <b>get-fix-order</b>  (limit: 3)",
+   "gap": 0.7
+  },
+  {
+   "kind": "res",
+   "text": "  ⎿  week of 2026-12-14 · 3 items with reasons · crew walking routes",
+   "gap": 0.8
+  },
+  {
+   "kind": "tool",
+   "text": "",
+   "html": "&#9679; holly &middot; <b>get-pattern-results</b>  (pattern: disorder-contagion)",
+   "gap": 0.7
+  },
+  {
+   "kind": "res",
+   "text": "  ⎿  supported · 8x more litter · 15 vs 27 episodes · p < 0.001",
+   "gap": 0.9
+  },
+  {
+   "kind": "res",
+   "text": " ",
+   "gap": 0.1
+  },
+  {
+   "kind": "ans",
+   "text": "Holly says this week's top three are all graffiti removals:",
+   "gap": 0.5
+  },
+  {
+   "kind": "ans",
+   "text": "",
+   "html": "<b>1.</b> STREET-18 &middot; A-4 &middot; North crew &middot; score 8 &mdash; open 8 days; slow cleanup here, 8x more litter",
+   "gap": 0.5
+  },
+  {
+   "kind": "ans",
+   "text": "",
+   "html": "<b>2.</b> STREET-25 &middot; C-3 &middot; Central crew &middot; score 8 &mdash; open 6 days, same litter risk",
+   "gap": 0.5
+  },
+  {
+   "kind": "ans",
+   "text": "",
+   "html": "<b>3.</b> STREET-26 &middot; C-3 &middot; Central crew &middot; score 7.2 &mdash; same block as #2, one visit clears both",
+   "gap": 0.6
+  },
+  {
+   "kind": "res",
+   "text": "Caveat: observational data from this district, not proof of cause.",
+   "gap": 0.3
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "holly-video",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource/share-tech-mono": "^5.3.1",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.10.41",
+    "playwright": "^1.66.0",
+    "playwright-recast": "^0.24.0"
+  }
+}

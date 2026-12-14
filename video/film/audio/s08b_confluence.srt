@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:02,347
+It writes all of this up in Confluence, too.
+
+2
+00:00:02,647 --> 00:00:05,953
+The hypothesis, the source, how it was checked, and the limits.
+
+3
+00:00:06,253 --> 00:00:09,005
+So anyone on the team can follow the reasoning.

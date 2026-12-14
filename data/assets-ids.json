@@ -1,0 +1,730 @@
+{
+ "workspaceId": "59d020cd-6285-4236-9606-b847abca6d77",
+ "schemaId": "16",
+ "blockTypeId": "147",
+ "assetTypeId": "148",
+ "blocks": {
+  "A-1": {
+   "id": "4684",
+   "objectKey": "HSD-4684"
+  },
+  "A-2": {
+   "id": "4685",
+   "objectKey": "HSD-4685"
+  },
+  "A-3": {
+   "id": "4686",
+   "objectKey": "HSD-4686"
+  },
+  "A-4": {
+   "id": "4687",
+   "objectKey": "HSD-4687"
+  },
+  "A-5": {
+   "id": "4688",
+   "objectKey": "HSD-4688"
+  },
+  "A-6": {
+   "id": "4689",
+   "objectKey": "HSD-4689"
+  },
+  "B-1": {
+   "id": "4690",
+   "objectKey": "HSD-4690"
+  },
+  "B-2": {
+   "id": "4691",
+   "objectKey": "HSD-4691"
+  },
+  "B-3": {
+   "id": "4692",
+   "objectKey": "HSD-4692"
+  },
+  "B-4": {
+   "id": "4693",
+   "objectKey": "HSD-4693"
+  },
+  "B-5": {
+   "id": "4694",
+   "objectKey": "HSD-4694"
+  },
+  "B-6": {
+   "id": "4695",
+   "objectKey": "HSD-4695"
+  },
+  "C-1": {
+   "id": "4696",
+   "objectKey": "HSD-4696"
+  },
+  "C-2": {
+   "id": "4697",
+   "objectKey": "HSD-4697"
+  },
+  "C-3": {
+   "id": "4698",
+   "objectKey": "HSD-4698"
+  },
+  "C-4": {
+   "id": "4699",
+   "objectKey": "HSD-4699"
+  },
+  "C-5": {
+   "id": "4700",
+   "objectKey": "HSD-4700"
+  },
+  "C-6": {
+   "id": "4701",
+   "objectKey": "HSD-4701"
+  },
+  "D-1": {
+   "id": "4702",
+   "objectKey": "HSD-4702"
+  },
+  "D-2": {
+   "id": "4703",
+   "objectKey": "HSD-4703"
+  },
+  "D-3": {
+   "id": "4704",
+   "objectKey": "HSD-4704"
+  },
+  "D-4": {
+   "id": "4705",
+   "objectKey": "HSD-4705"
+  },
+  "D-5": {
+   "id": "4706",
+   "objectKey": "HSD-4706"
+  },
+  "D-6": {
+   "id": "4707",
+   "objectKey": "HSD-4707"
+  },
+  "E-1": {
+   "id": "4708",
+   "objectKey": "HSD-4708"
+  },
+  "E-2": {
+   "id": "4709",
+   "objectKey": "HSD-4709"
+  },
+  "E-3": {
+   "id": "4710",
+   "objectKey": "HSD-4710"
+  },
+  "E-4": {
+   "id": "4711",
+   "objectKey": "HSD-4711"
+  },
+  "E-5": {
+   "id": "4712",
+   "objectKey": "HSD-4712"
+  },
+  "E-6": {
+   "id": "4713",
+   "objectKey": "HSD-4713"
+  }
+ },
+ "assets": {
+  "BEN-A1-01": {
+   "id": "4714",
+   "objectKey": "HSD-4714"
+  },
+  "BEN-A1-02": {
+   "id": "4715",
+   "objectKey": "HSD-4715"
+  },
+  "LGT-A1-01": {
+   "id": "4716",
+   "objectKey": "HSD-4716"
+  },
+  "LGT-A1-02": {
+   "id": "4717",
+   "objectKey": "HSD-4717"
+  },
+  "BIN-A1-01": {
+   "id": "4718",
+   "objectKey": "HSD-4718"
+  },
+  "BIN-A1-02": {
+   "id": "4719",
+   "objectKey": "HSD-4719"
+  },
+  "BEN-A2-01": {
+   "id": "4720",
+   "objectKey": "HSD-4720"
+  },
+  "BEN-A2-02": {
+   "id": "4721",
+   "objectKey": "HSD-4721"
+  },
+  "LGT-A2-01": {
+   "id": "4722",
+   "objectKey": "HSD-4722"
+  },
+  "LGT-A2-02": {
+   "id": "4723",
+   "objectKey": "HSD-4723"
+  },
+  "BIN-A2-01": {
+   "id": "4724",
+   "objectKey": "HSD-4724"
+  },
+  "BEN-A3-01": {
+   "id": "4725",
+   "objectKey": "HSD-4725"
+  },
+  "BEN-A3-02": {
+   "id": "4726",
+   "objectKey": "HSD-4726"
+  },
+  "LGT-A3-01": {
+   "id": "4727",
+   "objectKey": "HSD-4727"
+  },
+  "BIN-A3-01": {
+   "id": "4728",
+   "objectKey": "HSD-4728"
+  },
+  "TRE-A3-01": {
+   "id": "4729",
+   "objectKey": "HSD-4729"
+  },
+  "BEN-A4-01": {
+   "id": "4730",
+   "objectKey": "HSD-4730"
+  },
+  "LGT-A4-01": {
+   "id": "4731",
+   "objectKey": "HSD-4731"
+  },
+  "BIN-A4-01": {
+   "id": "4732",
+   "objectKey": "HSD-4732"
+  },
+  "BEN-A5-01": {
+   "id": "4733",
+   "objectKey": "HSD-4733"
+  },
+  "BEN-A5-02": {
+   "id": "4734",
+   "objectKey": "HSD-4734"
+  },
+  "LGT-A5-01": {
+   "id": "4735",
+   "objectKey": "HSD-4735"
+  },
+  "LGT-A5-02": {
+   "id": "4736",
+   "objectKey": "HSD-4736"
+  },
+  "BIN-A5-01": {
+   "id": "4737",
+   "objectKey": "HSD-4737"
+  },
+  "BIN-A5-02": {
+   "id": "4738",
+   "objectKey": "HSD-4738"
+  },
+  "TRE-A5-01": {
+   "id": "4739",
+   "objectKey": "HSD-4739"
+  },
+  "BEN-A6-01": {
+   "id": "4740",
+   "objectKey": "HSD-4740"
+  },
+  "LGT-A6-01": {
+   "id": "4741",
+   "objectKey": "HSD-4741"
+  },
+  "BIN-A6-01": {
+   "id": "4742",
+   "objectKey": "HSD-4742"
+  },
+  "BEN-B1-01": {
+   "id": "4743",
+   "objectKey": "HSD-4743"
+  },
+  "BEN-B1-02": {
+   "id": "4744",
+   "objectKey": "HSD-4744"
+  },
+  "LGT-B1-01": {
+   "id": "4745",
+   "objectKey": "HSD-4745"
+  },
+  "BIN-B1-01": {
+   "id": "4746",
+   "objectKey": "HSD-4746"
+  },
+  "BEN-B2-01": {
+   "id": "4747",
+   "objectKey": "HSD-4747"
+  },
+  "LGT-B2-01": {
+   "id": "4748",
+   "objectKey": "HSD-4748"
+  },
+  "BIN-B2-01": {
+   "id": "4749",
+   "objectKey": "HSD-4749"
+  },
+  "BIN-B2-02": {
+   "id": "4750",
+   "objectKey": "HSD-4750"
+  },
+  "TRE-B2-01": {
+   "id": "4751",
+   "objectKey": "HSD-4751"
+  },
+  "BEN-B3-01": {
+   "id": "4752",
+   "objectKey": "HSD-4752"
+  },
+  "LGT-B3-01": {
+   "id": "4753",
+   "objectKey": "HSD-4753"
+  },
+  "BIN-B3-01": {
+   "id": "4754",
+   "objectKey": "HSD-4754"
+  },
+  "TRE-B3-01": {
+   "id": "4755",
+   "objectKey": "HSD-4755"
+  },
+  "PLZ-B3-01": {
+   "id": "4756",
+   "objectKey": "HSD-4756"
+  },
+  "BEN-B4-01": {
+   "id": "4757",
+   "objectKey": "HSD-4757"
+  },
+  "LGT-B4-01": {
+   "id": "4758",
+   "objectKey": "HSD-4758"
+  },
+  "LGT-B4-02": {
+   "id": "4759",
+   "objectKey": "HSD-4759"
+  },
+  "BIN-B4-01": {
+   "id": "4760",
+   "objectKey": "HSD-4760"
+  },
+  "TRE-B4-01": {
+   "id": "4761",
+   "objectKey": "HSD-4761"
+  },
+  "BEN-B5-01": {
+   "id": "4762",
+   "objectKey": "HSD-4762"
+  },
+  "BEN-B5-02": {
+   "id": "4763",
+   "objectKey": "HSD-4763"
+  },
+  "LGT-B5-01": {
+   "id": "4764",
+   "objectKey": "HSD-4764"
+  },
+  "BIN-B5-01": {
+   "id": "4765",
+   "objectKey": "HSD-4765"
+  },
+  "BEN-B6-01": {
+   "id": "4766",
+   "objectKey": "HSD-4766"
+  },
+  "LGT-B6-01": {
+   "id": "4767",
+   "objectKey": "HSD-4767"
+  },
+  "LGT-B6-02": {
+   "id": "4768",
+   "objectKey": "HSD-4768"
+  },
+  "BIN-B6-01": {
+   "id": "4769",
+   "objectKey": "HSD-4769"
+  },
+  "BIN-B6-02": {
+   "id": "4770",
+   "objectKey": "HSD-4770"
+  },
+  "TRE-B6-01": {
+   "id": "4771",
+   "objectKey": "HSD-4771"
+  },
+  "BEN-C1-01": {
+   "id": "4772",
+   "objectKey": "HSD-4772"
+  },
+  "LGT-C1-01": {
+   "id": "4773",
+   "objectKey": "HSD-4773"
+  },
+  "LGT-C1-02": {
+   "id": "4774",
+   "objectKey": "HSD-4774"
+  },
+  "BIN-C1-01": {
+   "id": "4775",
+   "objectKey": "HSD-4775"
+  },
+  "TRE-C1-01": {
+   "id": "4776",
+   "objectKey": "HSD-4776"
+  },
+  "BEN-C2-01": {
+   "id": "4777",
+   "objectKey": "HSD-4777"
+  },
+  "LGT-C2-01": {
+   "id": "4778",
+   "objectKey": "HSD-4778"
+  },
+  "LGT-C2-02": {
+   "id": "4779",
+   "objectKey": "HSD-4779"
+  },
+  "BIN-C2-01": {
+   "id": "4780",
+   "objectKey": "HSD-4780"
+  },
+  "BIN-C2-02": {
+   "id": "4781",
+   "objectKey": "HSD-4781"
+  },
+  "TRE-C2-01": {
+   "id": "4782",
+   "objectKey": "HSD-4782"
+  },
+  "PLZ-C2-01": {
+   "id": "4783",
+   "objectKey": "HSD-4783"
+  },
+  "BEN-C3-01": {
+   "id": "4784",
+   "objectKey": "HSD-4784"
+  },
+  "LGT-C3-01": {
+   "id": "4785",
+   "objectKey": "HSD-4785"
+  },
+  "LGT-C3-02": {
+   "id": "4786",
+   "objectKey": "HSD-4786"
+  },
+  "BIN-C3-01": {
+   "id": "4787",
+   "objectKey": "HSD-4787"
+  },
+  "BIN-C3-02": {
+   "id": "4788",
+   "objectKey": "HSD-4788"
+  },
+  "BEN-C4-01": {
+   "id": "4789",
+   "objectKey": "HSD-4789"
+  },
+  "BEN-C4-02": {
+   "id": "4790",
+   "objectKey": "HSD-4790"
+  },
+  "LGT-C4-01": {
+   "id": "4791",
+   "objectKey": "HSD-4791"
+  },
+  "BIN-C4-01": {
+   "id": "4792",
+   "objectKey": "HSD-4792"
+  },
+  "TRE-C4-01": {
+   "id": "4793",
+   "objectKey": "HSD-4793"
+  },
+  "PLZ-C4-01": {
+   "id": "4794",
+   "objectKey": "HSD-4794"
+  },
+  "BEN-C5-01": {
+   "id": "4795",
+   "objectKey": "HSD-4795"
+  },
+  "BEN-C5-02": {
+   "id": "4796",
+   "objectKey": "HSD-4796"
+  },
+  "LGT-C5-01": {
+   "id": "4797",
+   "objectKey": "HSD-4797"
+  },
+  "BIN-C5-01": {
+   "id": "4798",
+   "objectKey": "HSD-4798"
+  },
+  "BIN-C5-02": {
+   "id": "4799",
+   "objectKey": "HSD-4799"
+  },
+  "TRE-C5-01": {
+   "id": "4800",
+   "objectKey": "HSD-4800"
+  },
+  "BEN-C6-01": {
+   "id": "4801",
+   "objectKey": "HSD-4801"
+  },
+  "BEN-C6-02": {
+   "id": "4802",
+   "objectKey": "HSD-4802"
+  },
+  "LGT-C6-01": {
+   "id": "4803",
+   "objectKey": "HSD-4803"
+  },
+  "BIN-C6-01": {
+   "id": "4804",
+   "objectKey": "HSD-4804"
+  },
+  "BIN-C6-02": {
+   "id": "4805",
+   "objectKey": "HSD-4805"
+  },
+  "TRE-C6-01": {
+   "id": "4806",
+   "objectKey": "HSD-4806"
+  },
+  "BEN-D1-01": {
+   "id": "4807",
+   "objectKey": "HSD-4807"
+  },
+  "BEN-D1-02": {
+   "id": "4808",
+   "objectKey": "HSD-4808"
+  },
+  "LGT-D1-01": {
+   "id": "4809",
+   "objectKey": "HSD-4809"
+  },
+  "BIN-D1-01": {
+   "id": "4810",
+   "objectKey": "HSD-4810"
+  },
+  "BEN-D2-01": {
+   "id": "4811",
+   "objectKey": "HSD-4811"
+  },
+  "BEN-D2-02": {
+   "id": "4812",
+   "objectKey": "HSD-4812"
+  },
+  "LGT-D2-01": {
+   "id": "4813",
+   "objectKey": "HSD-4813"
+  },
+  "LGT-D2-02": {
+   "id": "4814",
+   "objectKey": "HSD-4814"
+  },
+  "BIN-D2-01": {
+   "id": "4815",
+   "objectKey": "HSD-4815"
+  },
+  "BIN-D2-02": {
+   "id": "4816",
+   "objectKey": "HSD-4816"
+  },
+  "TRE-D2-01": {
+   "id": "4817",
+   "objectKey": "HSD-4817"
+  },
+  "BEN-D3-01": {
+   "id": "4818",
+   "objectKey": "HSD-4818"
+  },
+  "LGT-D3-01": {
+   "id": "4819",
+   "objectKey": "HSD-4819"
+  },
+  "LGT-D3-02": {
+   "id": "4820",
+   "objectKey": "HSD-4820"
+  },
+  "BIN-D3-01": {
+   "id": "4821",
+   "objectKey": "HSD-4821"
+  },
+  "BIN-D3-02": {
+   "id": "4822",
+   "objectKey": "HSD-4822"
+  },
+  "PLZ-D3-01": {
+   "id": "4823",
+   "objectKey": "HSD-4823"
+  },
+  "BEN-D4-01": {
+   "id": "4824",
+   "objectKey": "HSD-4824"
+  },
+  "BEN-D4-02": {
+   "id": "4825",
+   "objectKey": "HSD-4825"
+  },
+  "LGT-D4-01": {
+   "id": "4826",
+   "objectKey": "HSD-4826"
+  },
+  "BIN-D4-01": {
+   "id": "4827",
+   "objectKey": "HSD-4827"
+  },
+  "BEN-D5-01": {
+   "id": "4828",
+   "objectKey": "HSD-4828"
+  },
+  "BEN-D5-02": {
+   "id": "4829",
+   "objectKey": "HSD-4829"
+  },
+  "LGT-D5-01": {
+   "id": "4830",
+   "objectKey": "HSD-4830"
+  },
+  "LGT-D5-02": {
+   "id": "4831",
+   "objectKey": "HSD-4831"
+  },
+  "BIN-D5-01": {
+   "id": "4832",
+   "objectKey": "HSD-4832"
+  },
+  "BIN-D5-02": {
+   "id": "4833",
+   "objectKey": "HSD-4833"
+  },
+  "TRE-D5-01": {
+   "id": "4834",
+   "objectKey": "HSD-4834"
+  },
+  "BEN-D6-01": {
+   "id": "4835",
+   "objectKey": "HSD-4835"
+  },
+  "BEN-D6-02": {
+   "id": "4836",
+   "objectKey": "HSD-4836"
+  },
+  "LGT-D6-01": {
+   "id": "4837",
+   "objectKey": "HSD-4837"
+  },
+  "LGT-D6-02": {
+   "id": "4838",
+   "objectKey": "HSD-4838"
+  },
+  "BIN-D6-01": {
+   "id": "4839",
+   "objectKey": "HSD-4839"
+  },
+  "BIN-D6-02": {
+   "id": "4840",
+   "objectKey": "HSD-4840"
+  },
+  "TRE-D6-01": {
+   "id": "4841",
+   "objectKey": "HSD-4841"
+  },
+  "BEN-E1-01": {
+   "id": "4842",
+   "objectKey": "HSD-4842"
+  },
+  "BEN-E1-02": {
+   "id": "4843",
+   "objectKey": "HSD-4843"
+  },
+  "LGT-E1-01": {
+   "id": "4844",
+   "objectKey": "HSD-4844"
+  },
+  "BIN-E1-01": {
+   "id": "4845",
+   "objectKey": "HSD-4845"
+  },
+  "BIN-E1-02": {
+   "id": "4846",
+   "objectKey": "HSD-4846"
+  },
+  "BEN-E2-01": {
+   "id": "4847",
+   "objectKey": "HSD-4847"
+  },
+  "LGT-E2-01": {
+   "id": "4848",
+   "objectKey": "HSD-4848"
+  },
+  "LGT-E2-02": {
+   "id": "4849",
+   "objectKey": "HSD-4849"
+  },
+  "BIN-E2-01": {
+   "id": "4850",
+   "objectKey": "HSD-4850"
+  },
+  "TRE-E2-01": {
+   "id": "4851",
+   "objectKey": "HSD-4851"
+  },
+  "BEN-E3-01": {
+   "id": "4852",
+   "objectKey": "HSD-4852"
+  },
+  "BEN-E3-02": {
+   "id": "4853",
+   "objectKey": "HSD-4853"
+  },
+  "LGT-E3-01": {
+   "id": "4854",
+   "objectKey": "HSD-4854"
+  },
+  "LGT-E3-02": {
+   "id": "4855",
+   "objectKey": "HSD-4855"
+  },
+  "BIN-E3-01": {
+   "id": "4856",
+   "objectKey": "HSD-4856"
+  },
+  "TRE-E3-01": {
+   "id": "4857",
+   "objectKey": "HSD-4857"
+  },
+  "BEN-E4-01": {
+   "id": "4858",
+   "objectKey": "HSD-4858"
+  },
+  "LGT-E4-01": {
+   "id": "4859",
+   "objectKey": "HSD-4859"
+  },
+  "LGT-E4-02": {
+   "id": "4860",
+   "objectKey": "HSD-4860"
+  },
+  "BIN-E4-01": {
+   "id": "4861",
+   "objectKey": "HSD-4861"
+  },
+  "TRE-E4-01": {
+   "id": "4862",
+   "objectKey": "HSD-4862"
+  },
+  "BEN-E5-01": {
+   "id": "4863",
+   "objectKey": "HSD-4863"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+1
+00:00:00,000 --> 00:00:04,011
+When there isn't enough data, like shade in the plazas, Holly just says so.
+
+2
+00:00:04,311 --> 00:00:05,271
+No guessing.
+
+3
+00:00:05,571 --> 00:00:08,856
+Every result shows its sample size, and where it came from.
